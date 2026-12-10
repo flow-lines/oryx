@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@custom-variant dark (&:is(.dark, .dark *));
+
+:root {
+  --oryx-accent: #0f766e;
+  --oryx-accent-hover: #0d9488;
+  --oryx-accent-soft: rgba(15, 118, 110, 0.1);
+}
+
+.dark {
+  --oryx-accent: #14b8a6;
+  --oryx-accent-hover: #2dd4bf;
+  --oryx-accent-soft: rgba(20, 184, 166, 0.14);
+}
+
+body {
+  font-family: "IBM Plex Sans Arabic", "Outfit", system-ui, -apple-system, sans-serif;
+}
+
+.font-display {
+  font-family: "Outfit", "IBM Plex Sans Arabic", system-ui, sans-serif;
+}
+
+.font-mono-tabular {
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

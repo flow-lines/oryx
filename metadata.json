@@ -1,0 +1,6 @@
+{
+  "name": "ORYX — Universal Business Management System",
+  "description": "ORYX by FLOW LINES: Unified, industry-adaptive administrative, operational, and double-entry financial operating system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
